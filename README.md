@@ -1,2 +1,1 @@
-# hola-mundo-ehe
-repositorio de prueba
+este es mi primer repositorio en GitHub, estoy fliz:)
